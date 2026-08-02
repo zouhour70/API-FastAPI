@@ -1,0 +1,34 @@
+{
+    "model_type": "XGBoost",
+    "threshold": 0.67,
+    "features": [
+        "amt",
+        "heure_transaction",
+        "jour_semaine",
+        "mois",
+        "is_nuit",
+        "is_weekend",
+        "age_porteur",
+        "distance_client_tpe",
+        "delta_temps_meme_carte",
+        "freq_terminal_24h",
+        "montant_vs_moy_terminal",
+        "mcc_risque",
+        "montant_z_score_global",
+        "montant_x_distance",
+        "nuit_x_montant",
+        "age_risque"
+    ],
+    "performance": {
+        "f1_score": 0.8059701492537313,
+        "recall": 0.7552447552447552,
+        "precision": 0.864,
+        "auc_roc": 0.9969118490994519
+    },
+    "criteria_met": {
+        "F1-Score >= 0.80": true,
+        "AUC-ROC >= 0.90": true,
+        "Recall >= 0.75": true
+    },
+    "date": "2026-07-30 14:37:38"
+}
